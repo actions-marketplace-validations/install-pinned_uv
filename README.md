@@ -4,7 +4,7 @@
 <!-- ⚠️auto-generated from init.py, do not edit manually ⚠️-->
 <!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
 
-![](https://shields.io/badge/python-%3E=3.8-blue)
+![](https://shields.io/badge/python-%3E=3.11-blue)
 ![](https://shields.io/badge/runner%20os-Windows%20%7C%20Linux%20%7C%20macOS-blue)
 
 Securely install the latest [uv](https://pypi.org/project/uv/) release from PyPI.
@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install uv from PyPI
-        uses: install-pinned/uv@1c087555f0b82c91c0430b62ca2d7e688bc38a04  # 0.12.9
+        uses: install-pinned/uv@2c6a0ed3d771e10fd95d4e005f21cdecaea14e78  # 0.14.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
